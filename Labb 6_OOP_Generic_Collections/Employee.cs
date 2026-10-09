@@ -4,11 +4,11 @@ using System.Text;
 
 namespace Labb_6_OOP_Generic_Collections
 {
-    internal class Employee
+    internal class Employee //visar en anställd med namn, kön, id och saldo
     {
-        string Gender { get; set; }
-        int Id { get; set; }
-        string Name { get; set; }
-        int Salary { get; set; }
+        public string Gender { get; set; } //egenskap för anställdas kön
+        public int Id { get; set; } //egenskap för anställdas Id
+        public string Name { get; set; } //egenskap för anställdas namn
+        public int Salary { get; set; } //egenskap för anställdas saldo
     }
 }
